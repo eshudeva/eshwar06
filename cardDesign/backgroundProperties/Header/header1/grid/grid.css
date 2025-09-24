@@ -1,0 +1,39 @@
+.main-container{
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    gap: 20px;
+}
+
+.main-container1{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 20px;
+}
+
+.main-container2{
+    display: grid;
+    grid-template-columns: minmax(300px,1fr) 1fr 1fr;
+    gap: 20px;
+}
+.main-container3{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+    gap: 20px;
+}
+.main-container4{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+.box{
+    height: 100px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.container{
+    display: grid;
+       grid-template-columns: minmax(300px,1fr) 1fr 1fr;
+    gap: 20px;
+
+}

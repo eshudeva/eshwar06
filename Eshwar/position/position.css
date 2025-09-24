@@ -1,0 +1,26 @@
+.main-container{
+    height: 500px;
+    width: 700px;
+    border: 1px solid black;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    color: white;
+}
+.box1{
+    background-color: red;
+    color: white;
+    
+}
+.box2{
+    background-color:orange;
+    color: white;
+    position: relative;
+    left: 150px;
+    top: 10px;
+}
+.box3{
+    background-color: green;
+    color: white;
+}

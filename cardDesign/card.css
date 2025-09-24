@@ -1,0 +1,48 @@
+.inner-container {
+    height: 275px;
+    width: 187px;
+    border: 2px solid black;
+    padding: 8px;
+}
+
+.heading {
+    text-align: center;
+}
+
+.para {
+    font-size: 13px;
+    text-align: center;
+}
+
+.read-btn {
+    background-color: black;
+    color: white;
+    width: 150px;
+    padding: 6px;
+    border-radius: 30px;
+    font-size: 11px;
+    margin-left: 16px;
+}
+
+.read-btn1 {
+    background-color: white;
+    color: palevioletred;
+    width: 150px;
+    padding: 6px;
+    border-radius: 30px;
+    font-size: 11px;
+    margin-left: 16px;
+}
+
+.insta-container {
+    background-color: palevioletred;
+    color: white;
+}
+
+.main-container {
+    display: flex;
+    gap: 15px;
+    margin-left: 10px;
+    justify-content: center;
+    margin-top: 150px;
+}

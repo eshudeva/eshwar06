@@ -1,0 +1,103 @@
+.bg-image,
+.no-repeat,
+.repeat-X,
+.repeat-Y,
+.x-center,
+.x-left,
+.x-right,
+.y-center,
+.y-left,
+.y-right,
+.conic,
+.linear,
+.radial {
+    height: 1000px;
+    width: 1000px;
+    border: 2px solid black;
+    background-image: url(https://images6.fanpop.com/image/photos/36900000/Spiderman-and-MJ-spider-man-36993421-500-577.png);
+    display: flex;
+}
+
+.no-repeat {
+    background-repeat: no-repeat;
+}
+
+.repeat-X {
+    background-repeat: repeat-x;
+}
+
+.repeat-Y {
+    background-repeat: repeat-y;
+}
+
+.bg-repeat,
+.bg-positionx,
+.bg-positiony,
+.bg-image1 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.x-center {
+    background-position: center;
+    background-repeat: no repeat;
+}
+
+.x-left {
+    background-position: left;
+    background-repeat: no repeat;
+}
+
+.x-right {
+    background-position: right;
+    background-repeat: no repeat;
+}
+
+.y-center {
+    background-position: center;
+    background-repeat: no repeat;
+}
+
+.y-left {
+    background-position: left;
+    background-repeat: no repeat;
+}
+
+.y-right {
+    background-position: right;
+    background-repeat: no repeat;
+}
+
+.background {
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 951px;
+    width: 500px;
+    border: 2px solid black;
+    background-image: url(https://images6.fanpop.com/image/photos/36900000/Spiderman-and-MJ-spider-man-36993421-500-577.png);
+}
+
+.conic {
+    background-image: conic-gradient(red, yellow, green);
+}
+
+.linear {
+    background-image: linear-gradient(red, blue, green);
+}
+
+.radial {
+    background-image: radial-gradient(blue, black, yellow);
+}
+
+.padding {
+    background-origin: padding-box;
+}
+
+.border {
+    background-origin: border-box;
+}
+
+.content {
+    background-origin: content-box;
+}

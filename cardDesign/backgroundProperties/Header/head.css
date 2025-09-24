@@ -1,0 +1,56 @@
+.main-container{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(244, 221, 221);
+display: flex;
+justify-content: space-around;
+        align-items: center;
+
+}
+body{
+    margin: 0;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+}
+.inner-container{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+.inner-container1{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.order-btn{
+    border: none;
+    background-color:#F04506;
+    color: white;
+    border-radius: 30px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;    
+}
+.one:hover{
+color: #F04506;
+}
+.two:hover{
+color: #F04506;
+}
+.three:hover{
+color: #F04506;
+}
+.four:hover{
+color: #F04506;
+}
+.five:hover{
+color: #F04506;
+}

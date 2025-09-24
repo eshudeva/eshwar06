@@ -1,0 +1,83 @@
+.main-container{
+    height: 1860px;
+    width: 950px;
+    border: 3px solid black;
+    margin: auto;
+    font-family: sans-serif;
+}
+.pic{
+    margin-top: 10px;
+    margin-left: 10px;
+    width: 930px;
+}
+.question1{
+    color: white;
+    padding:3px;
+    word-spacing: 5px;
+    background-color: green;
+}
+.answer1{
+    word-spacing: 4px;
+    font-size: medium;
+   padding: 3px;
+}
+.question2{
+    color: white;
+    padding:3px;
+    word-spacing: 5px;
+    background-color: orange;
+}
+.question3{
+     color: white;
+    padding:3px;
+    word-spacing: 5px;
+    background-color: green;
+}
+.x{
+    margin-left: 60px;
+}
+.y{
+margin-left: 60px;
+}
+.z{
+    margin-left: 60px;
+}
+.para{
+    background-color:rgb(188, 188, 188);
+    text-align: center;
+    font-size:large;
+    padding: 5px;
+}
+.ten{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.eleven{
+     color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.like{
+    text-align: center;
+}
+.share{
+    text-align: center;
+     color: blue;
+    text-decoration: underline;
+}
+.follow{
+    text-align:center
+}
+.fb{
+    text-align: center;
+    color: red;
+}
+.phone{
+    text-align: center;
+}
+.EL{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}

@@ -1,0 +1,47 @@
+/* class selectors */
+.my-para {
+    color: blueviolet;
+}
+
+.para {
+    color: yellowgreen;
+    font-size: small
+}
+
+/* id selectors */
+#main-heading {
+    color: rgb(14, 1, 1);
+}
+
+/* universal selectors */
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* element selectors */
+p {
+    color: darkorchid;
+}
+
+/* Group Selectors */
+.Login-btn,
+.Signup-btn,
+.LogOut-btn {
+    height: 50px;
+    width: 100px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+.Login-btn {
+    background-color: blue;
+}
+
+.Signup-btn {
+    background-color: darkblue;
+}
+
+.LogOut-btn {
+    background-color: red;
+}
